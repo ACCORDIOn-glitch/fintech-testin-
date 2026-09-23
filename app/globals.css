@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #f2ece0;
+  --color-cream: #e9dfc9;
+  --color-sand: #d9cbae;
+  --color-ink: #14120d;
+  --color-coal: #0b0a08;
+  --color-agave: #33473a;
+  --color-agave-deep: #1e2a22;
+  --color-amber: #c07a2e;
+  --color-gold: #d3b06a;
+  --color-clay: #9e5b3c;
+  --color-stone: #8a8378;
+
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-grotesk: "Archivo", "Helvetica Neue", sans-serif;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-grotesk);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-ivory);
+}
+
+/* ---------- editorial type ---------- */
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+}
+.eyebrow {
+  font-family: var(--font-grotesk);
+  font-size: 0.68rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.headline-massive {
+  font-family: var(--font-display);
+  font-weight: 300;
+  line-height: 0.88;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+.rule {
+  height: 1px;
+  background: currentColor;
+  opacity: 0.25;
+}
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* ---------- texture ---------- */
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  width: 200%;
+  height: 200%;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain-shift 0.9s steps(4) infinite;
+}
+@keyframes grain-shift {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-2%, 3%); }
+  50% { transform: translate(3%, -2%); }
+  75% { transform: translate(-3%, -3%); }
+  100% { transform: translate(2%, 2%); }
+}
+
+/* ---------- mask line reveals ---------- */
+.mask-line {
+  overflow: hidden;
+  display: block;
+}
+.mask-line > span {
+  display: block;
+  will-change: transform;
+}
+
+/* ---------- image placeholders ---------- */
+.asset-tag {
+  font-family: var(--font-grotesk);
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  padding: 0.45rem 0.8rem;
+  opacity: 0.85;
+}
+.placeholder-frame {
+  position: relative;
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0 14px,
+      rgba(20, 18, 13, 0.045) 14px 15px
+    );
+}
+.placeholder-frame::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px dashed currentColor;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* ---------- dom bottle ---------- */
+.dom-bottle {
+  will-change: transform;
+  filter: drop-shadow(0 40px 60px rgba(11, 10, 8, 0.28));
+}
+
+/* ---------- nav ---------- */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* ---------- marquee ---------- */
+@keyframes marquee-x {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee-x 28s linear infinite;
+}
+
+/* ---------- misc ---------- */
+.clip-hero {
+  clip-path: inset(0 0 0 0);
+}
+.text-stroke {
+  -webkit-text-stroke: 1px currentColor;
+  -webkit-text-fill-color: transparent;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@media (max-width: 768px) {
+  .headline-massive {
+    line-height: 0.92;
+  }
+}
