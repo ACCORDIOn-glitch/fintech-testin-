@@ -20,11 +20,11 @@
     <path d="M280 275 C 360 275, 380 320, 480 320"/>
     <path d="M280 385 C 380 385, 380 340, 480 340"/>
   </g>
-  <rect x="480" y="240" width="240" height="160" fill="#111" stroke="#C8FF3D" stroke-width="2"/>
+  <rect x="480" y="240" width="240" height="160" fill="#111" stroke="#22D3EE" stroke-width="2"/>
   <text x="505" y="285" fill="#777" font-family="monospace" font-size="20" letter-spacing="3">GOHIGHLEVEL</text>
   <text x="505" y="325" fill="#F5F5F0" font-family="monospace" font-size="30">CRM</text>
-  <text x="505" y="360" fill="#C8FF3D" font-family="monospace" font-size="20">● 25 unified</text>
-  <g stroke="#C8FF3D" stroke-width="2" fill="none" opacity="0.8">
+  <text x="505" y="360" fill="#22D3EE" font-family="monospace" font-size="20">● 25 unified</text>
+  <g stroke="#22D3EE" stroke-width="2" fill="none" opacity="0.8">
     <path d="M720 320 H 800"/>
   </g>
   <text x="830" y="90" fill="#777" font-family="monospace" font-size="22" letter-spacing="4">PIPELINE</text>
@@ -34,8 +34,8 @@
     <text x="850" y="178" fill="#777">auto-captured</text>
     <rect x="830" y="215" width="310" height="80" fill="#111" stroke="#292929" stroke-width="1.5"/>
     <text x="850" y="247" fill="#F5F5F0">Qualified — buyer</text>
-    <text x="850" y="273" fill="#C8FF3D">● intent: high</text>
-    <rect x="830" y="310" width="310" height="80" fill="#111" stroke="#C8FF3D" stroke-width="1.5"/>
+    <text x="850" y="273" fill="#22D3EE">● intent: high</text>
+    <rect x="830" y="310" width="310" height="80" fill="#111" stroke="#22D3EE" stroke-width="1.5"/>
     <text x="850" y="342" fill="#F5F5F0">Viewing booked</text>
     <text x="850" y="368" fill="#777">Sat · 11:00 AM</text>
   </g>

@@ -30,8 +30,8 @@ Small uppercase labels with wide tracking act as the "system metadata" voice.
 ## 5. Color choices
 
 Restrained dark editorial palette: `#0A0A0A` background, `#111111` surfaces,
-`#F5F5F0` text, `#929292` muted, `#292929` hairline borders. The lime accent
-`#C8FF3D` is rationed to CTAs, active states, key metadata and workflow progress —
+`#F5F5F0` text, `#929292` muted, `#292929` hairline borders. The cyan accent
+`#22D3EE` is rationed to CTAs, active states, key metadata and workflow progress —
 never large fills. Project diagrams carry the cyan/blue richness inside framed
 artifacts while the page around them stays quiet.
 
@@ -50,13 +50,13 @@ pipeline UIs (stages, statuses, timestamps as visual language).
 
 ## 8. Major interactions
 
-1. **Sticky nav** with scroll background transition, active-route lime underline, full
+1. **Sticky nav** with scroll background transition, active-route cyan underline, full
    mobile drawer (focus trap, Escape, scroll lock, focus restore).
 2. **Hero LeadFlow** — looping New → Captured → Qualified → Nurtured → Booked
    visualization with per-stage metadata and progress bar.
 3. **Follow the Lead** (signature) — scroll-linked 6-stage lifecycle; sticky lead
    record transforms as stages pass.
-4. **Project hover** — image zoom + lime progress edge on case-study frames.
+4. **Project hover** — image zoom + cyan progress edge on case-study frames.
 5. **Capabilities list** — hover/focus expands rows, number grows, tools reveal.
 6. **Magnetic CTAs** — spring pull on fine pointers only.
 7. **Testimonial pager** — one large quote, clear illustrative labeling.
@@ -69,7 +69,7 @@ Server components by default; client components only for interactivity.
 
 ## 10. Accessibility decisions
 
-Skip link, semantic landmarks, one H1 per page, visible lime focus rings,
+Skip link, semantic landmarks, one H1 per page, visible cyan focus rings,
 labeled/invalid-associated form fields with `role="alert"` errors, keyboard-first
 capability list and constellation, `aria-live` regions for dynamic panels,
 `prefers-reduced-motion` honored globally (MotionConfig + static fallbacks),

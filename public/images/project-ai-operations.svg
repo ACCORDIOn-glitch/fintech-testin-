@@ -20,8 +20,8 @@
     <path d="M650 270 C 720 270, 720 340, 790 340"/>
     <path d="M650 400 C 720 400, 720 340, 790 340"/>
   </g>
-  <rect x="430" y="230" width="220" height="180" rx="10" fill="#14210A" stroke="#C8FF3D" stroke-width="2"/>
-  <text x="455" y="275" fill="#C8FF3D" font-family="monospace" font-size="20">✦ AI TRIAGE</text>
+  <rect x="430" y="230" width="220" height="180" rx="10" fill="#14210A" stroke="#22D3EE" stroke-width="2"/>
+  <text x="455" y="275" fill="#22D3EE" font-family="monospace" font-size="20">✦ AI TRIAGE</text>
   <text x="455" y="310" fill="#F5F5F0" font-family="monospace" font-size="20">enrich record</text>
   <text x="455" y="340" fill="#F5F5F0" font-family="monospace" font-size="20">score intent</text>
   <text x="455" y="370" fill="#F5F5F0" font-family="monospace" font-size="20">draft reply</text>
@@ -33,14 +33,14 @@
     <rect x="830" y="250" width="310" height="110" rx="10" fill="#111" stroke="#292929" stroke-width="1.5"/>
     <text x="855" y="290" fill="#F5F5F0">Follow-up started</text>
     <text x="855" y="320" fill="#777">sequence matched</text>
-    <rect x="830" y="380" width="310" height="110" rx="10" fill="#111" stroke="#C8FF3D" stroke-width="1.5"/>
+    <rect x="830" y="380" width="310" height="110" rx="10" fill="#111" stroke="#22D3EE" stroke-width="1.5"/>
     <text x="855" y="420" fill="#F5F5F0">Team notified</text>
-    <text x="855" y="450" fill="#C8FF3D">● only when human needed</text>
+    <text x="855" y="450" fill="#22D3EE">● only when human needed</text>
   </g>
   <rect x="60" y="560" width="1080" height="130" fill="#111" stroke="#292929" stroke-width="1.5"/>
   <g font-family="monospace" font-size="20">
     <text x="90" y="605" fill="#777">RUN LOG · last 24h</text>
-    <text x="90" y="645" fill="#C8FF3D">● 142 executions</text>
+    <text x="90" y="645" fill="#22D3EE">● 142 executions</text>
     <text x="400" y="645" fill="#F5F5F0">○ 0 silent failures</text>
     <text x="710" y="645" fill="#56CCF2">◉ avg run 1.8s</text>
   </g>

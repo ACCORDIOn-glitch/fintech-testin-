@@ -101,5 +101,5 @@ backgrounds, minimal dependency footprint.
 diagrams) standing in for two client-supplied images that were unavailable at
 build time. Swap path: save finals as
 `/public/images/zar-business-insights.jpg` and `/public/images/business-automation.jpg`,
-update `image`/`imageAlt` in `data/projects.ts`. Favicon is a lime "S" monogram
+update `image`/`imageAlt` in `data/projects.ts`. Favicon is a cyan "S" monogram
 (`app/icon.svg`).
