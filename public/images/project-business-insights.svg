@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Business data insights dashboard">
-  <rect width="1200" height="800" fill="#0A0A0A"/>
+  <rect width="1200" height="800" fill="#060D14"/>
   <text x="60" y="80" fill="#777" font-family="monospace" font-size="22" letter-spacing="4">OPERATIONS · THIS WEEK</text>
   <g font-family="monospace">
-    <rect x="60" y="110" width="350" height="150" fill="#111" stroke="#292929" stroke-width="1.5"/>
+    <rect x="60" y="110" width="350" height="150" fill="#0B1520" stroke="#292929" stroke-width="1.5"/>
     <text x="85" y="150" fill="#777" font-size="20">ACTIVITIES LOGGED</text>
     <text x="85" y="205" fill="#F5F5F0" font-size="52">1,284</text>
     <text x="85" y="238" fill="#56CCF2" font-size="20">▲ structured at capture</text>
-    <rect x="425" y="110" width="350" height="150" fill="#111" stroke="#292929" stroke-width="1.5"/>
+    <rect x="425" y="110" width="350" height="150" fill="#0B1520" stroke="#292929" stroke-width="1.5"/>
     <text x="450" y="150" fill="#777" font-size="20">RECORDS ORGANIZED</text>
     <text x="450" y="205" fill="#F5F5F0" font-size="52">98%</text>
     <text x="450" y="238" fill="#56CCF2" font-size="20">▲ auto-categorized</text>
-    <rect x="790" y="110" width="350" height="150" fill="#111" stroke="#22D3EE" stroke-width="1.5"/>
+    <rect x="790" y="110" width="350" height="150" fill="#0B1520" stroke="#22D3EE" stroke-width="1.5"/>
     <text x="815" y="150" fill="#777" font-size="20">INSIGHTS FLAGGED</text>
     <text x="815" y="205" fill="#F5F5F0" font-size="52">17</text>
     <text x="815" y="238" fill="#22D3EE" font-size="20">● 3 need action</text>
   </g>
-  <rect x="60" y="290" width="700" height="380" fill="#111" stroke="#292929" stroke-width="1.5"/>
+  <rect x="60" y="290" width="700" height="380" fill="#0B1520" stroke="#292929" stroke-width="1.5"/>
   <text x="85" y="330" fill="#777" font-family="monospace" font-size="20" letter-spacing="3">ACTIVITY BY CHANNEL</text>
   <g>
     <rect x="110" y="560" width="70" height="60" fill="#1E4A5F"/>
@@ -29,7 +29,7 @@
     <polyline points="145,540 235,490 325,520 415,440 505,470 595,400 685,450" fill="none" stroke="#22D3EE" stroke-width="2.5"/>
     <circle cx="595" cy="400" r="7" fill="#22D3EE"/>
   </g>
-  <rect x="780" y="290" width="360" height="380" fill="#111" stroke="#292929" stroke-width="1.5"/>
+  <rect x="780" y="290" width="360" height="380" fill="#0B1520" stroke="#292929" stroke-width="1.5"/>
   <text x="805" y="330" fill="#777" font-family="monospace" font-size="20" letter-spacing="3">SIGNAL FEED</text>
   <g font-family="monospace" font-size="20">
     <text x="805" y="375" fill="#22D3EE">● repeat inquiry spike</text>

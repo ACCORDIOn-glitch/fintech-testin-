@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Creator DM automation chat flow">
-  <rect width="1200" height="800" fill="#0A0A0A"/>
+  <rect width="1200" height="800" fill="#060D14"/>
   <text x="60" y="90" fill="#777" font-family="monospace" font-size="22" letter-spacing="4">INSTAGRAM · COMMENT TRIGGER</text>
   <rect x="60" y="120" width="500" height="110" rx="18" fill="#161616" stroke="#292929" stroke-width="1.5"/>
   <text x="95" y="165" fill="#929292" font-family="sans-serif" font-size="24">follower_22: “send me the guide 🙌”</text>
@@ -17,7 +17,7 @@
   <text x="90" y="592" fill="#F5F5F0" font-family="sans-serif" font-size="23">Sending the automation guide…</text>
   <text x="90" y="622" fill="#56CCF2" font-family="monospace" font-size="19">resource delivered · tag: qualified</text>
   <text x="640" y="90" fill="#777" font-family="monospace" font-size="22" letter-spacing="4">CONVERSATION OUTCOME</text>
-  <rect x="640" y="120" width="500" height="525" fill="#111" stroke="#292929" stroke-width="1.5"/>
+  <rect x="640" y="120" width="500" height="525" fill="#0B1520" stroke="#292929" stroke-width="1.5"/>
   <g font-family="monospace" font-size="21">
     <text x="675" y="175" fill="#777">COMMENT → DM</text>
     <text x="675" y="210" fill="#22D3EE">● opened · 0.4s</text>

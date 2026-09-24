@@ -29,7 +29,7 @@ Small uppercase labels with wide tracking act as the "system metadata" voice.
 
 ## 5. Color choices
 
-Restrained dark editorial palette: `#0A0A0A` background, `#111111` surfaces,
+Restrained deep navy-black palette: `#060D14` background, `#0B1520` surfaces,
 `#F5F5F0` text, `#929292` muted, `#292929` hairline borders. The cyan accent
 `#22D3EE` is rationed to CTAs, active states, key metadata and workflow progress —
 never large fills. Project diagrams carry the cyan/blue richness inside framed
