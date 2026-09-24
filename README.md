@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Saga Cious — CRM & Marketing Automation Specialist
 
-## Getting Started
+Personal portfolio for **Saga Cious**, built around the concept **"SYSTEMS THAT SELL"**:
+a dark editorial site that converts visitors into clients by demonstrating systems
+thinking — who Saga is, what problem gets solved, how the systems work, and proof.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Narrative homepage: hero with live lead-flow visualization → problem statement →
+  scroll-linked "Follow the Lead" lifecycle → editorial case showcase → interactive
+  capabilities → about preview → experience timeline → testimonials → contact CTA
+- 4 detailed case-study pages (GoHighLevel real-estate CRM, ManyChat creator DMs,
+  business insights, n8n AI lead operations) with architecture diagrams
+- About page with interactive skill constellation, experience timeline, education
+- Accessible contact form with validation (frontend-complete, backend TODO documented)
+- Sticky nav with active states + accessible mobile drawer, custom 404
+- Full technical SEO: per-route metadata, OG/Twitter, sitemap, robots, JSON-LD
+
+## Tech stack
+
+Next.js 16 (App Router, Turbopack) · React 19 · TypeScript (strict) · Tailwind CSS v4 ·
+`motion` (`motion/react`) · `lucide-react` · `next/font` (Space Grotesk + Inter)
+
+## Project structure
+
+```text
+app/                  routes: page, about, work, work/[slug], contact,
+                      not-found, sitemap, robots, icon, layout, globals
+components/
+  layout/             Navbar, Footer
+  motion/             MotionProvider, Reveal, MagneticButton
+  home/               Hero, LeadFlow, IntroSection, FollowTheLead,
+                      SelectedWork, Capabilities, AboutPreview,
+                      ExperienceTimeline, Testimonials, ContactCTA
+  work/               WorkIndex, CaseStudy, WorkflowDiagram, ProjectVisual
+  about/              SkillConstellation
+  contact/            ContactForm
+  ui/                 Container, SectionLabel
+data/                 projects.ts, profile.ts   (single source of truth)
+lib/                  site.ts, utils.ts
+public/images/        crafted SVG case-study artifacts (placeholders)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Local setup
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npm run dev        # http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Development commands
 
-## Learn More
+```bash
+npm run dev        # dev server (Turbopack)
+npm run build      # production build
+npm run start      # serve production build
+npm run lint       # eslint
+npx tsc --noEmit   # typecheck
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Production build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build && npm run start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Fully static-capable (no server runtime required). For Cloudflare Pages static
+hosting, set `output: "export"` in `next.config.ts` before building.
 
-## Deploy on Vercel
+## Deployment instructions
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Any modern Next.js host (Vercel, Netlify, Cloudflare, Node server) works.
+No database, no backend, no required services.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Environment variables
+
+See `.env.example`. Nothing required to run. When email delivery is added for the
+contact form, document keys there — never commit secrets, never expose keys to
+client components.
+
+## Accessibility notes
+
+WCAG 2.2 AA-oriented: skip link, landmarks, one H1 per page, visible focus,
+labeled + error-associated form fields, keyboard-operable lists/constellation,
+`aria-live` status regions, reduced-motion fallbacks throughout.
+
+## SEO notes
+
+Metadata API per route, canonicals, OG/Twitter cards, sitemap + robots, favicon,
+JSON-LD ProfessionalService (known facts only), semantic HTML.
+
+## Performance notes
+
+Self-hosted fonts, optimized responsive images (lazy below fold), client
+components only where interactive, transform/opacity animation, zero video
+backgrounds, minimal dependency footprint.
+
+## Image / asset notes
+
+`public/images/project-*.svg` are **crafted placeholders** (dark technical
+diagrams) standing in for two client-supplied images that were unavailable at
+build time. Swap path: save finals as
+`/public/images/zar-business-insights.jpg` and `/public/images/business-automation.jpg`,
+update `image`/`imageAlt` in `data/projects.ts`. Favicon is a lime "S" monogram
+(`app/icon.svg`).

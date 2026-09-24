@@ -1,38 +1,91 @@
-import type { Metadata } from "next";
-import { Fraunces, Archivo } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
+import MotionProvider from "@/components/motion/MotionProvider";
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
+import { SITE } from "@/lib/site";
 
-const display = Fraunces({
+const display = Space_Grotesk({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
-const grotesk = Archivo({
-  variable: "--font-grotesk",
+const body = Inter({
+  variable: "--font-body",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "AGUAVIDA — Tequila, Reimagined",
-  description:
-    "Aguavida is a contemporary tequila house. Agave, earth, fire and time — bottled as four expressions. An immersive brand experience.",
-  keywords: ["tequila", "aguavida", "blanco", "reposado", "anejo", "agave", "luxury spirits"],
-  openGraph: {
-    title: "AGUAVIDA — Tequila, Reimagined",
-    description: "A cinematic brand experience. Four expressions. One agave.",
-    type: "website",
+  metadataBase: new URL(SITE.url),
+  title: {
+    default: SITE.title,
+    template: "%s | Saga Cious",
   },
+  description: SITE.description,
+  openGraph: {
+    type: "website",
+    locale: SITE.locale,
+    siteName: "Saga Cious",
+    title: SITE.title,
+    description: SITE.description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE.title,
+    description: SITE.description,
+  },
+  robots: { index: true, follow: true },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0A0A0A",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${grotesk.variable} h-full`}>
-      <body className="bg-ivory text-ink antialiased">{children}</body>
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
+      <body className="bg-void text-ink antialiased">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-void"
+        >
+          Skip to content
+        </a>
+        <MotionProvider>
+          <Navbar />
+          <main id="main">{children}</main>
+          <Footer />
+        </MotionProvider>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "ProfessionalService",
+              name: "Saga Cious — CRM & Marketing Automation Specialist",
+              description: SITE.description,
+              url: SITE.url,
+              areaServed: "Worldwide",
+              knowsAbout: [
+                "GoHighLevel",
+                "CRM automation",
+                "Marketing automation",
+                "ManyChat",
+                "n8n",
+                "AI workflows",
+                "Lead qualification",
+                "Sales pipelines",
+              ],
+            }),
+          }}
+        />
+      </body>
     </html>
   );
 }

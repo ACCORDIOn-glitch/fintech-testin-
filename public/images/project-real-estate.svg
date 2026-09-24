@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Real estate lead system diagram">
+  <rect width="1200" height="800" fill="#0A0A0A"/>
+  <g stroke="#292929" stroke-width="1">
+    <path d="M0 200H1200M0 400H1200M0 600H1200M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800" opacity="0.5"/>
+  </g>
+  <text x="60" y="90" fill="#777" font-family="monospace" font-size="22" letter-spacing="4">LEAD SOURCES</text>
+  <g font-family="monospace" font-size="20">
+    <rect x="60" y="120" width="220" height="90" fill="#111" stroke="#56CCF2" stroke-width="1.5"/>
+    <text x="80" y="157" fill="#F5F5F0">Portals</text>
+    <text x="80" y="185" fill="#777">12 new today</text>
+    <rect x="60" y="230" width="220" height="90" fill="#111" stroke="#56CCF2" stroke-width="1.5"/>
+    <text x="80" y="267" fill="#F5F5F0">Paid ads</text>
+    <text x="80" y="295" fill="#777">8 new today</text>
+    <rect x="60" y="340" width="220" height="90" fill="#111" stroke="#56CCF2" stroke-width="1.5"/>
+    <text x="80" y="377" fill="#F5F5F0">Referrals</text>
+    <text x="80" y="405" fill="#777">5 new today</text>
+  </g>
+  <g stroke="#56CCF2" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M280 165 C 380 165, 380 300, 480 300"/>
+    <path d="M280 275 C 360 275, 380 320, 480 320"/>
+    <path d="M280 385 C 380 385, 380 340, 480 340"/>
+  </g>
+  <rect x="480" y="240" width="240" height="160" fill="#111" stroke="#C8FF3D" stroke-width="2"/>
+  <text x="505" y="285" fill="#777" font-family="monospace" font-size="20" letter-spacing="3">GOHIGHLEVEL</text>
+  <text x="505" y="325" fill="#F5F5F0" font-family="monospace" font-size="30">CRM</text>
+  <text x="505" y="360" fill="#C8FF3D" font-family="monospace" font-size="20">● 25 unified</text>
+  <g stroke="#C8FF3D" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M720 320 H 800"/>
+  </g>
+  <text x="830" y="90" fill="#777" font-family="monospace" font-size="22" letter-spacing="4">PIPELINE</text>
+  <g font-family="monospace" font-size="20">
+    <rect x="830" y="120" width="310" height="80" fill="#111" stroke="#292929" stroke-width="1.5"/>
+    <text x="850" y="152" fill="#F5F5F0">New inquiry</text>
+    <text x="850" y="178" fill="#777">auto-captured</text>
+    <rect x="830" y="215" width="310" height="80" fill="#111" stroke="#292929" stroke-width="1.5"/>
+    <text x="850" y="247" fill="#F5F5F0">Qualified — buyer</text>
+    <text x="850" y="273" fill="#C8FF3D">● intent: high</text>
+    <rect x="830" y="310" width="310" height="80" fill="#111" stroke="#C8FF3D" stroke-width="1.5"/>
+    <text x="850" y="342" fill="#F5F5F0">Viewing booked</text>
+    <text x="850" y="368" fill="#777">Sat · 11:00 AM</text>
+  </g>
+  <g stroke="#56CCF2" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M985 400 V 480 H 600 V 440" stroke-dasharray="8 6"/>
+  </g>
+  <text x="620" y="510" fill="#777" font-family="monospace" font-size="20">follow-up loop: SMS + email · day 1–14</text>
+  <rect x="60" y="560" width="1080" height="140" fill="#111" stroke="#292929" stroke-width="1.5"/>
+  <text x="90" y="605" fill="#777" font-family="monospace" font-size="20" letter-spacing="3">SPEED-TO-LEAD</text>
+  <text x="90" y="650" fill="#F5F5F0" font-family="monospace" font-size="28">First response: automatic · &lt; 60 seconds</text>
+  <text x="830" y="740" fill="#555" font-family="monospace" font-size="18">system diagram — illustrative</text>
+</svg>
