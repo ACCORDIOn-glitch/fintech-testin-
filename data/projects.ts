@@ -150,9 +150,9 @@ export const PROJECTS: Project[] = [
       "Insights must trigger actions or they are decoration.",
       "Start with the decisions, work backward to the data.",
     ],
-    image: "/images/project-business-insights.svg",
+    image: "/images/zar-business-insights.jpg",
     imageAlt:
-      "Abstract business data visualization: operational activity flowing into organized dashboards and insight panels",
+      "ZAR Solutions business data visualization: blue-toned analytics dashboard showing operational charts and insights",
   },
   {
     slug: "ai-lead-operations",
@@ -192,9 +192,9 @@ export const PROJECTS: Project[] = [
       "Every automated flow needs an observable failure path.",
       "Webhooks beat polling for lead responsiveness.",
     ],
-    image: "/images/project-ai-operations.svg",
+    image: "/images/business-automation.jpg",
     imageAlt:
-      "Diagram of the AI lead operations system: lead sources flowing through webhooks and n8n into AI processing, CRM updates and team notifications",
+      "Scale Your Business With Automation graphic: blue automation-themed visual with workflow and growth motifs",
   },
 ];
 
