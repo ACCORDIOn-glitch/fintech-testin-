@@ -22,8 +22,8 @@ sells the *outcome* (follow-up that happens automatically) while tools
 ## 4. Typography choices
 
 Two families, loaded via `next/font` (self-hosted, zero CLS):
-- **Space Grotesk** (display) — technical, confident, slightly engineered feel that
-  matches CRM/workflow subject matter. Uppercase, tight tracking for headlines.
+- **Sora** (display) — geometric, modern systems feel; confident uppercase
+  headlines with tight tracking.
 - **Inter** (body/UI) — neutral, highly legible for descriptions, labels, forms.
 Small uppercase labels with wide tracking act as the "system metadata" voice.
 

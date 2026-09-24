@@ -19,7 +19,7 @@ thinking — who Saga is, what problem gets solved, how the systems work, and pr
 ## Tech stack
 
 Next.js 16 (App Router, Turbopack) · React 19 · TypeScript (strict) · Tailwind CSS v4 ·
-`motion` (`motion/react`) · `lucide-react` · `next/font` (Space Grotesk + Inter)
+`motion` (`motion/react`) · `lucide-react` · `next/font` (Sora + Inter)
 
 ## Project structure
 
