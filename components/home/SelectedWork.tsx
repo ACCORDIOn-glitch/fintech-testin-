@@ -56,7 +56,7 @@ export default function SelectedWork() {
                       aria-label={`View case study: ${p.title}`}
                       className="block"
                     >
-                      <ProjectVisual src={p.image} alt={p.imageAlt} />
+                      <ProjectVisual src={p.image} alt={p.imageAlt} ratio={p.ratio} />
                     </Link>
                   </Reveal>
                   <div className={cn("lg:col-span-5", flip && "lg:order-1")}>

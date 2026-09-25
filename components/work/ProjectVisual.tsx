@@ -5,11 +5,13 @@ export default function ProjectVisual({
   src,
   alt,
   className,
+  ratio = "aspect-[16/10]",
   eager = false,
 }: {
   src: string;
   alt: string;
   className?: string;
+  ratio?: string;
   eager?: boolean;
 }) {
   return (
@@ -19,7 +21,7 @@ export default function ProjectVisual({
         className
       )}
     >
-      <div className="relative aspect-[16/10] w-full">
+      <div className={cn("relative w-full", ratio)}>
         <Image
           src={src}
           alt={alt}

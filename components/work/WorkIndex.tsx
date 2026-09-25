@@ -43,7 +43,7 @@ export default function WorkIndex() {
                       aria-label={`View case study: ${p.title}`}
                     >
                       <div className="lg:col-span-8">
-                        <ProjectVisual src={p.image} alt={p.imageAlt} />
+                        <ProjectVisual src={p.image} alt={p.imageAlt} ratio={p.ratio} />
                       </div>
                       <div className="lg:col-span-4">
                         <p className="label text-faint">

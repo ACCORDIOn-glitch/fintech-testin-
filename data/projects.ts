@@ -19,6 +19,8 @@ export type Project = {
   /** Path under /public. Crafted placeholder until client supplies final art. */
   image: string;
   imageAlt: string;
+  /** Frame ratio for the visual. Square art must not be cropped by wide frames. */
+  ratio?: string;
 };
 
 export const PROJECTS: Project[] = [
@@ -153,6 +155,7 @@ export const PROJECTS: Project[] = [
     image: "/images/zar-business-insights.jpg",
     imageAlt:
       "ZAR Solutions business data visualization: blue-toned analytics dashboard showing operational charts and insights",
+    ratio: "aspect-square",
   },
   {
     slug: "ai-lead-operations",
@@ -195,6 +198,7 @@ export const PROJECTS: Project[] = [
     image: "/images/business-automation.jpg",
     imageAlt:
       "Scale Your Business With Automation graphic: blue automation-themed visual with workflow and growth motifs",
+    ratio: "aspect-square",
   },
 ];
 

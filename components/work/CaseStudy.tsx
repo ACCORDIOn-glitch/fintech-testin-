@@ -72,7 +72,7 @@ export default function CaseStudy({ project }: { project: Project }) {
             </dl>
           </Reveal>
           <Reveal delay={0.15} amount={0.2}>
-            <ProjectVisual src={project.image} alt={project.imageAlt} className="mt-10" eager />
+            <ProjectVisual src={project.image} alt={project.imageAlt} ratio={project.ratio} className="mt-10" eager />
           </Reveal>
         </Container>
       </section>
