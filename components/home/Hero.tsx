@@ -18,7 +18,7 @@ export default function Hero() {
             <Reveal delay={0.08}>
               <h1
                 id="hero-heading"
-                className="font-display display-tight mt-6 text-[2.6rem] font-bold uppercase leading-[1.02] sm:text-6xl lg:text-7xl"
+                className="font-display display-tight mt-6 text-[1.7rem] font-bold uppercase leading-[1.02] min-[400px]:text-[2.6rem] sm:text-6xl lg:text-7xl"
               >
                 I build systems that make lead follow-up happen{" "}
                 <span className="text-accent">automatically.</span>
