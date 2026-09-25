@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { Container, SectionLabel } from "@/components/ui/Primitives";
 import Reveal from "@/components/motion/Reveal";
@@ -13,9 +14,23 @@ export default function AboutPreview() {
               <SectionLabel index="05">About</SectionLabel>
             </Reveal>
             <Reveal delay={0.05}>
-              <p className="font-display mt-6 text-6xl font-bold text-accent sm:text-7xl" aria-hidden="true">
-                SC
-              </p>
+              <div className="group relative overflow-hidden border border-line bg-void">
+                <div className="relative aspect-[4/5] w-full">
+                  <Image
+                    src="/images/saga-portrait.jpg"
+                    alt="Portrait of Saga Cious, CRM and Marketing Automation Specialist"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 400px"
+                    loading="lazy"
+                    className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                  />
+                </div>
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 top-0 h-0.5 origin-left scale-x-0 bg-accent transition-transform duration-500 group-hover:scale-x-100"
+                />
+              </div>
+              <p className="label mt-3 text-faint">Saga Cious — CRM &amp; Automation Specialist</p>
             </Reveal>
           </div>
           <div className="lg:col-span-8">

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { EXPERIENCE } from "@/data/profile";
 import { Container, SectionLabel } from "@/components/ui/Primitives";
 import Reveal from "@/components/motion/Reveal";
@@ -28,7 +29,27 @@ export default function AboutPage() {
               I like turning messy processes into systems that make sense.
             </h1>
           </Reveal>
-          <div className="mt-8 grid gap-6 leading-relaxed text-muted md:grid-cols-2">
+          <div className="mt-10 grid gap-10 lg:grid-cols-12">
+            <Reveal delay={0.08} className="lg:col-span-4">
+              <div className="group relative overflow-hidden border border-line bg-void lg:sticky lg:top-24">
+                <div className="relative aspect-[4/5] w-full">
+                  <Image
+                    src="/images/saga-portrait.jpg"
+                    alt="Portrait of Saga Cious, CRM and Marketing Automation Specialist"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 450px"
+                    loading="lazy"
+                    className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                  />
+                </div>
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 top-0 h-0.5 origin-left scale-x-0 bg-accent transition-transform duration-500 group-hover:scale-x-100"
+                />
+              </div>
+              <p className="label mt-3 text-faint">Saga Cious — CRM &amp; Automation Specialist</p>
+            </Reveal>
+            <div className="space-y-5 leading-relaxed text-muted lg:col-span-8">
             <Reveal delay={0.1}>
               <div className="space-y-5">
                 <p>
