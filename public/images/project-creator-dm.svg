@@ -8,9 +8,9 @@
     <path d="M310 216 V 272" stroke-dasharray="8 6"/>
   </g>
   <text x="60" y="326" fill="#777" font-family="monospace" font-size="22" letter-spacing="4">DM FLOW · MANYCHAT</text>
-  <rect x="60" y="352" width="420" height="92" rx="18" fill="#12303F" stroke="#56CCF2" stroke-width="1.5"/>
-  <text x="90" y="390" fill="#F5F5F0" font-family="sans-serif" font-size="23">Got you — what are you working on?</text>
-  <text x="90" y="420" fill="#56CCF2" font-family="monospace" font-size="19">quick replies: growth | systems | offers</text>
+  <rect x="60" y="352" width="470" height="92" rx="18" fill="#12303F" stroke="#56CCF2" stroke-width="1.5"/>
+  <text x="90" y="390" fill="#F5F5F0" font-family="sans-serif" font-size="22">Got you — what are you working on?</text>
+  <text x="90" y="420" fill="#56CCF2" font-family="monospace" font-size="17">quick replies: growth | systems | offers</text>
   <rect x="200" y="460" width="280" height="70" rx="18" fill="#0A2530" stroke="#22D3EE" stroke-width="1.5"/>
   <text x="230" y="504" fill="#F5F5F0" font-family="sans-serif" font-size="23">systems</text>
   <rect x="60" y="546" width="460" height="92" rx="18" fill="#12303F" stroke="#56CCF2" stroke-width="1.5"/>
