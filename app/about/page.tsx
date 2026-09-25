@@ -78,6 +78,7 @@ export default function AboutPage() {
               </div>
             </Reveal>
           </div>
+        </div>
         </Container>
       </section>
 
