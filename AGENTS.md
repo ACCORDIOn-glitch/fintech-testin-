@@ -18,7 +18,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - **Single source of truth:** `data/projects.ts`, `data/profile.ts`, `lib/site.ts`. Never duplicate project content across components.
 - **Design tokens:** `--background #060D14`, `--surface #0B1520`, `--foreground #F5F5F0`, `--muted #929292`, `--accent #22D3EE` (sparingly), `--border #1E2E3F`. Fonts: Sora (display), Inter (body) via `next/font`.
 - **Motion:** CSS for hovers/transitions; Motion only for scroll-linked, layout, gesture, spring, enter/exit. Honor `prefers-reduced-motion` (`MotionConfig reducedMotion="user"` + static fallbacks in LeadFlow/FollowTheLead/Reveal).
-- **Images:** crafted SVG artifacts in `public/images/` are placeholders. When real JPGs arrive, save as `/public/images/zar-business-insights.jpg` and `/public/images/business-automation.jpg`, update `data/projects.ts`, keep `next/image` usage.
+- **Images:** SAG-branded SVG artwork in `public/images/` (`sag-*.svg` hero pieces, `project-*.svg` diagrams) + `saga-portrait.jpg`. If photographic finals arrive, save under `/public/images/`, update `data/projects.ts`, keep `next/image` usage.
 - **Honesty rules:** no invented metrics, testimonials stay labeled illustrative until real quotes exist, no invented social URLs (`lib/site.ts` CONTACT).
 - **Validate:** `npx tsc --noEmit`, `npx eslint .`, `npm run dev` route check, `npm run build`. Fix root causes; never suppress errors to pass builds.
 - **Recovery:** AGUAVIDA site preserved at git tag `aguavida-v1` (live on Cloudflare Pages, project `aguavida`).

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="SAG Solutions — turn your business data into valuable insights">
+  <defs>
+    <radialGradient id="sagbg" cx="50%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#0E2233"/>
+      <stop offset="55%" stop-color="#081420"/>
+      <stop offset="100%" stop-color="#060D14"/>
+    </radialGradient>
+    <linearGradient id="sagbar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="sagline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#sagbg)"/>
+  <g stroke="#1E2E3F" stroke-width="1" opacity="0.6">
+    <path d="M0 300H900M0 600H900M300 0V900M600 0V900"/>
+  </g>
+
+  <!-- SAG SOLUTIONS mark -->
+  <g text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="450" y="110" fill="#F0FBFF" font-size="64" font-weight="900" font-style="italic" letter-spacing="2">SAG</text>
+    <rect x="368" y="128" width="164" height="30" fill="none" stroke="#7DD3E8" stroke-width="1.5"/>
+    <text x="450" y="150" fill="#FFFFFF" font-size="19" font-weight="700" letter-spacing="6">SOLUTIONS</text>
+  </g>
+
+  <!-- Headline -->
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-weight="900">
+    <text x="450" y="245" fill="#FFFFFF" font-size="42">TURN YOUR</text>
+    <text x="450" y="305" fill="#22D3EE" font-size="56">BUSINESS DATA</text>
+    <text x="450" y="360" fill="#FFFFFF" font-size="42">INTO VALUABLE INSIGHTS</text>
+  </g>
+  <line x1="180" y1="395" x2="720" y2="395" stroke="url(#sagline)" stroke-width="2"/>
+  <circle cx="450" cy="395" r="5" fill="#22D3EE"/>
+  <text x="450" y="430" fill="#929292" font-family="Arial, sans-serif" font-size="21" text-anchor="middle">Your everyday business activities generate valuable information.</text>
+  <text x="450" y="458" fill="#929292" font-family="Arial, sans-serif" font-size="21" text-anchor="middle">The right system turns it into useful insights.</text>
+
+  <!-- Dashboard panel -->
+  <rect x="180" y="500" width="540" height="300" rx="10" fill="#0B1520" stroke="#1E2E3F" stroke-width="1.5"/>
+  <rect x="180" y="500" width="540" height="44" rx="10" fill="#101C2A"/>
+  <circle cx="210" cy="522" r="5" fill="#22D3EE"/>
+  <circle cx="230" cy="522" r="5" fill="#1E2E3F"/>
+  <circle cx="250" cy="522" r="5" fill="#1E2E3F"/>
+  <text x="690" y="527" fill="#777777" font-family="monospace" font-size="16" text-anchor="end">SAG · OPS</text>
+
+  <!-- Line chart -->
+  <polyline points="220,680 280,640 340,655 400,600 460,620 520,570 580,590" fill="none" stroke="#22D3EE" stroke-width="3"/>
+  <circle cx="520" cy="570" r="6" fill="#22D3EE"/>
+  <circle cx="520" cy="570" r="11" fill="none" stroke="#22D3EE" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Bars -->
+  <g>
+    <rect x="610" y="660" width="26" height="60" fill="#0E7490"/>
+    <rect x="644" y="630" width="26" height="90" fill="#0E7490"/>
+    <rect x="678" y="590" width="26" height="130" fill="url(#sagbar)"/>
+  </g>
+
+  <!-- KPI chips -->
+  <g font-family="monospace" font-size="17">
+    <rect x="220" y="712" width="150" height="52" fill="#060D14" stroke="#1E2E3F"/>
+    <text x="236" y="734" fill="#777777">CAPTURED</text>
+    <text x="236" y="756" fill="#22D3EE">● 100%</text>
+    <rect x="382" y="712" width="150" height="52" fill="#060D14" stroke="#1E2E3F"/>
+    <text x="398" y="734" fill="#777777">QUALIFIED</text>
+    <text x="398" y="756" fill="#22D3EE">● AUTO</text>
+    <rect x="544" y="712" width="150" height="52" fill="#060D14" stroke="#22D3EE"/>
+    <text x="560" y="734" fill="#777777">BOOKED</text>
+    <text x="560" y="756" fill="#22D3EE">● SYNCED</text>
+  </g>
+</svg>

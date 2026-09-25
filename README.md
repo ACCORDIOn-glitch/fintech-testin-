@@ -97,9 +97,9 @@ backgrounds, minimal dependency footprint.
 
 ## Image / asset notes
 
-`public/images/project-*.svg` are **crafted placeholders** (dark technical
-diagrams) standing in for two client-supplied images that were unavailable at
-build time. Swap path: save finals as
-`/public/images/zar-business-insights.jpg` and `/public/images/business-automation.jpg`,
-update `image`/`imageAlt` in `data/projects.ts`. Favicon is a cyan "S" monogram
-(`app/icon.svg`).
+`public/images/sag-*.svg` are **SAG-branded hero artworks** (insights dashboard,
+scale-with-automation) and `project-*.svg` are supporting system diagrams —
+all hand-built in the site's navy/cyan language. `saga-portrait.jpg` is the
+founder portrait. If photographic finals arrive, save them under
+`/public/images/`, update `image`/`imageAlt` in `data/projects.ts`. Favicon is a
+cyan "S" monogram (`app/icon.svg`).

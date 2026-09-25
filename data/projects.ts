@@ -152,9 +152,9 @@ export const PROJECTS: Project[] = [
       "Insights must trigger actions or they are decoration.",
       "Start with the decisions, work backward to the data.",
     ],
-    image: "/images/zar-business-insights.jpg",
+    image: "/images/sag-business-insights.svg",
     imageAlt:
-      "SAG Solutions business data visualization: blue-toned analytics dashboard showing operational charts and insights",
+      "SAG Solutions artwork: turn your business data into valuable insights, with dashboard charts and pipeline stages",
     ratio: "aspect-square",
   },
   {
@@ -195,9 +195,9 @@ export const PROJECTS: Project[] = [
       "Every automated flow needs an observable failure path.",
       "Webhooks beat polling for lead responsiveness.",
     ],
-    image: "/images/business-automation.jpg",
+    image: "/images/sag-scale-automation.svg",
     imageAlt:
-      "Scale Your Business With Automation graphic: blue automation-themed visual with workflow and growth motifs",
+      "SAG Solutions artwork: scale your business with automation, a growth arrow flowing through capture, qualify, nurture and booked stages",
     ratio: "aspect-square",
   },
 ];

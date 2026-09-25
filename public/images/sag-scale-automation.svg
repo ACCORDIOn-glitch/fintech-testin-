@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="SAG Solutions — scale your business with automation">
+  <defs>
+    <radialGradient id="sagbg2" cx="50%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#0E2233"/>
+      <stop offset="55%" stop-color="#081420"/>
+      <stop offset="100%" stop-color="#060D14"/>
+    </radialGradient>
+    <linearGradient id="sagarrow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="sagline2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#sagbg2)"/>
+  <g stroke="#1E2E3F" stroke-width="1" opacity="0.6">
+    <path d="M0 300H900M0 600H900M300 0V900M600 0V900"/>
+  </g>
+
+  <!-- SAG SOLUTIONS mark -->
+  <g text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="450" y="110" fill="#F0FBFF" font-size="64" font-weight="900" font-style="italic" letter-spacing="2">SAG</text>
+    <rect x="368" y="128" width="164" height="30" fill="none" stroke="#7DD3E8" stroke-width="1.5"/>
+    <text x="450" y="150" fill="#FFFFFF" font-size="19" font-weight="700" letter-spacing="6">SOLUTIONS</text>
+  </g>
+
+  <!-- Headline -->
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-weight="900">
+    <text x="450" y="245" fill="#FFFFFF" font-size="42">SCALE YOUR BUSINESS</text>
+    <text x="450" y="305" fill="#22D3EE" font-size="56">WITH AUTOMATION</text>
+  </g>
+  <line x1="180" y1="340" x2="720" y2="340" stroke="url(#sagline2)" stroke-width="2"/>
+  <circle cx="450" cy="340" r="5" fill="#22D3EE"/>
+
+  <!-- Growth arrow -->
+  <path d="M180 700 C 350 690, 450 620, 560 520 S 680 400, 730 380" fill="none" stroke="url(#sagarrow)" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="730,380 692,386 712,414" fill="#22D3EE"/>
+
+  <!-- Workflow nodes along the arrow -->
+  <g font-family="monospace" font-size="16">
+    <g>
+      <rect x="180" y="706" width="150" height="64" rx="8" fill="#0B1520" stroke="#22D3EE" stroke-width="1.5"/>
+      <text x="196" y="732" fill="#F5F5F0">◉ CAPTURE</text>
+      <text x="196" y="754" fill="#777777">forms · chat · ads</text>
+    </g>
+    <g>
+      <rect x="375" y="626" width="150" height="64" rx="8" fill="#0B1520" stroke="#22D3EE" stroke-width="1.5"/>
+      <text x="391" y="652" fill="#F5F5F0">◉ QUALIFY</text>
+      <text x="391" y="674" fill="#777777">AI · scoring</text>
+    </g>
+    <g>
+      <rect x="540" y="516" width="150" height="64" rx="8" fill="#0B1520" stroke="#22D3EE" stroke-width="1.5"/>
+      <text x="556" y="542" fill="#F5F5F0">◉ NURTURE</text>
+      <text x="556" y="564" fill="#777777">SMS · email</text>
+    </g>
+    <g>
+      <rect x="640" y="396" width="150" height="64" rx="8" fill="#0B1520" stroke="#22D3EE" stroke-width="1.5"/>
+      <text x="656" y="422" fill="#F5F5F0">✦ BOOKED</text>
+      <text x="656" y="444" fill="#22D3EE">calendar synced</text>
+    </g>
+  </g>
+
+  <!-- Run stat strip -->
+  <g font-family="monospace" font-size="19">
+    <text x="180" y="830" fill="#777777">SYSTEM STATUS</text>
+    <text x="420" y="830" fill="#22D3EE">● RUNNING</text>
+    <text x="620" y="830" fill="#777777">24 / 7</text>
+  </g>
+</svg>
