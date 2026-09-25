@@ -17,7 +17,7 @@ export default function ProjectVisual({
   return (
     <div
       className={cn(
-        "group relative overflow-hidden border border-line bg-surface",
+        "frame-ticks group relative overflow-hidden border border-line bg-surface",
         className
       )}
     >

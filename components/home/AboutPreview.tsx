@@ -14,7 +14,7 @@ export default function AboutPreview() {
               <SectionLabel index="05">About</SectionLabel>
             </Reveal>
             <Reveal delay={0.05}>
-              <div className="group relative overflow-hidden border border-line bg-void">
+              <div className="frame-ticks group relative overflow-hidden border border-line bg-void">
                 <div className="relative aspect-[4/5] w-full">
                   <Image
                     src="/images/saga-portrait.jpg"

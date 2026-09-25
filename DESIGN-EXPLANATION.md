@@ -24,6 +24,8 @@ sells the *outcome* (follow-up that happens automatically) while tools
 Two families, loaded via `next/font` (self-hosted, zero CLS):
 - **Sora** (display) — geometric, modern systems feel; confident uppercase
   headlines with tight tracking.
+- **JetBrains Mono** (technical voice) — labels, metadata, readouts, buttons and
+  section markers set in mono to give the whole site an instrument-panel register.
 - **Inter** (body/UI) — neutral, highly legible for descriptions, labels, forms.
 Small uppercase labels with wide tracking act as the "system metadata" voice.
 

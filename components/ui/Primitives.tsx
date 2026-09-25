@@ -25,10 +25,14 @@ export function SectionLabel({
   className?: string;
 }) {
   return (
-    <p className={cn("label text-muted flex items-center gap-3", className)}>
-      {index && <span className="text-accent font-semibold">{index}</span>}
-      <span className="h-px w-8 bg-line" aria-hidden="true" />
+    <p className={cn("label flex items-center gap-3 text-muted", className)}>
+      {index && (
+        <span className="tnum text-accent" aria-hidden="true">
+          [{index}]
+        </span>
+      )}
       <span>{children}</span>
+      <span className="spec-leader" aria-hidden="true" />
     </p>
   );
 }

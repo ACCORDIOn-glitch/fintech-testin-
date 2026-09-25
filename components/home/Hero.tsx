@@ -35,7 +35,7 @@ export default function Hero() {
                 <MagneticButton>
                   <Link
                     href="/work"
-                    className="inline-flex items-center justify-center gap-2 bg-accent px-7 py-3.5 text-sm font-semibold text-void transition-colors hover:bg-ink"
+                    className="inline-flex items-center justify-center gap-2 bg-accent px-7 py-3.5 font-mono-tech text-[0.8rem] font-bold uppercase tracking-[0.14em] text-void transition-colors hover:bg-ink"
                   >
                     View selected work <ArrowRight size={16} aria-hidden="true" />
                   </Link>
@@ -43,12 +43,23 @@ export default function Hero() {
                 <MagneticButton>
                   <Link
                     href="/contact"
-                    className="inline-flex items-center justify-center gap-2 border border-line px-7 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
+                    className="inline-flex items-center justify-center gap-2 border border-line px-7 py-3.5 font-mono-tech text-[0.8rem] font-bold uppercase tracking-[0.14em] text-ink transition-colors hover:border-accent hover:text-accent"
                   >
                     Let&rsquo;s work together <ArrowUpRight size={16} aria-hidden="true" />
                   </Link>
                 </MagneticButton>
               </div>
+            </Reveal>
+            <Reveal delay={0.3}>
+              <p className="tnum dotgrid mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 border border-line px-4 py-2.5 font-mono-tech text-[0.68rem] uppercase tracking-[0.18em] text-faint">
+                <span className="text-accent">● Nominal</span>
+                <span aria-hidden="true">/</span>
+                <span>Lead-flow v2.1</span>
+                <span aria-hidden="true">/</span>
+                <span>Response &lt; 60s</span>
+                <span aria-hidden="true">/</span>
+                <span>Est. 2026</span>
+              </p>
             </Reveal>
           </div>
 

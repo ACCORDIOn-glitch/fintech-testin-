@@ -31,7 +31,7 @@ export default function AboutPage() {
           </Reveal>
           <div className="mt-10 grid gap-10 lg:grid-cols-12">
             <Reveal delay={0.08} className="lg:col-span-4">
-              <div className="group relative overflow-hidden border border-line bg-void lg:sticky lg:top-24">
+              <div className="frame-ticks group relative overflow-hidden border border-line bg-void lg:sticky lg:top-24">
                 <div className="relative aspect-[4/5] w-full">
                   <Image
                     src="/images/saga-portrait.jpg"
