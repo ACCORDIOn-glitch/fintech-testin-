@@ -74,6 +74,7 @@ export const PROJECTS: Project[] = [
     image: "/images/project-real-estate.svg",
     imageAlt:
       "Diagram of the real-estate lead system: sources feeding a CRM pipeline with qualification, follow-up and calendar booking stages",
+    ratio: "aspect-[3/2]",
   },
   {
     slug: "creator-dm-automation",
@@ -115,6 +116,7 @@ export const PROJECTS: Project[] = [
     image: "/images/project-creator-dm.svg",
     imageAlt:
       "Diagram of the creator DM system: Instagram comment triggering a DM flow through qualification to resource delivery and follow-up",
+    ratio: "aspect-[3/2]",
   },
   {
     slug: "business-automation",
