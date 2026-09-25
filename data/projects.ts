@@ -154,7 +154,7 @@ export const PROJECTS: Project[] = [
     ],
     image: "/images/zar-business-insights.jpg",
     imageAlt:
-      "ZAR Solutions business data visualization: blue-toned analytics dashboard showing operational charts and insights",
+      "SAG Solutions business data visualization: blue-toned analytics dashboard showing operational charts and insights",
     ratio: "aspect-square",
   },
   {
