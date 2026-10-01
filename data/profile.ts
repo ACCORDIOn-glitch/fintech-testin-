@@ -126,6 +126,49 @@ export const SKILLS: Skill[] = [
   },
 ];
 
+export type TeachingStrength = {
+  title: string;
+  description: string;
+};
+
+export const TEACHING_STRENGTHS: TeachingStrength[] = [
+  {
+    title: "Complex made simple",
+    description:
+      "Breaking difficult concepts into plain language students at any level can follow — the same clarity I bring to client systems.",
+  },
+  {
+    title: "Rooms that stay engaged",
+    description:
+      "Managing large classrooms while keeping participation active, not policed. Attention is earned through structure.",
+  },
+  {
+    title: "Struggle-spotting",
+    description:
+      "Reading where students get stuck and adapting the approach on the spot — diagnosis before prescription.",
+  },
+  {
+    title: "Progress, tracked",
+    description:
+      "Lessons, exercises and assessments designed end to end, with feedback that tells a student exactly what to do next.",
+  },
+];
+
+export const TEACHING_TRANSFERABLE: string[] = [
+  "Communication",
+  "Leadership",
+  "Client communication",
+  "Organization",
+  "Time management",
+  "Research",
+  "Problem-solving",
+  "Documentation",
+  "Training & onboarding",
+  "Presentation",
+  "Content development",
+  "Workflow design",
+];
+
 export type Testimonial = {
   quote: string;
   attribution: string;

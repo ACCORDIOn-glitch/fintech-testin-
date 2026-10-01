@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Non-portfolio experiments living beside the site:
+    "leadgen-api/**",
+    "test-results/**",
+    "ai project/**",
   ]),
 ]);
 

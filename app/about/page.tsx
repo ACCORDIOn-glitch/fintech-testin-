@@ -4,6 +4,7 @@ import { EXPERIENCE } from "@/data/profile";
 import { Container, SectionLabel } from "@/components/ui/Primitives";
 import Reveal from "@/components/motion/Reveal";
 import SkillConstellation from "@/components/about/SkillConstellation";
+import TeachingSection from "@/components/about/TeachingSection";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -132,12 +133,14 @@ export default function AboutPage() {
         </Container>
       </section>
 
+      <TeachingSection />
+
       <section aria-labelledby="edu-heading" className="border-t border-line bg-surface py-20 md:py-28">
         <Container>
           <div className="grid gap-8 md:grid-cols-12">
             <div className="md:col-span-4">
               <Reveal>
-                <SectionLabel index="04">Education</SectionLabel>
+                <SectionLabel index="05">Education</SectionLabel>
               </Reveal>
             </div>
             <div className="md:col-span-8">
