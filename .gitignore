@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Non-portfolio experiments living beside the site
+/leadgen-api/
+/test-results/
