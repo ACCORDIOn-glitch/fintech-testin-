@@ -1,9 +1,0 @@
-node_modules/
-dist/
-coverage/
-.env
-secrets/
-recordings/
-*.log
-test-results/
-playwright-report/
