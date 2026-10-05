@@ -11,7 +11,7 @@ export default function ContactCTA() {
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <Reveal>
-              <SectionLabel index="08">Contact</SectionLabel>
+              <SectionLabel index="11">Contact</SectionLabel>
             </Reveal>
             <Reveal delay={0.05}>
               <h2

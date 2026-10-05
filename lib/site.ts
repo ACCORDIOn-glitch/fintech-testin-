@@ -1,18 +1,20 @@
 export const SITE = {
-  name: "Saga Cious",
+  name: "Saga Shares",
+  person: "Emmanuel Victor",
   shortName: "Saga",
-  title: "Saga Cious | CRM & Marketing Automation Specialist",
+  title: "Emmanuel Victor — Saga Shares | GoHighLevel, Funnels, CRM & Automation",
   description:
-    "Saga Cious builds CRM systems, GoHighLevel automations, AI workflows and conversational experiences that help businesses capture, qualify and follow up with leads.",
+    "Emmanuel Victor (Saga Shares) builds connected digital systems — websites, funnels, GoHighLevel CRM, workflow automation, lead capture, nurturing and conversion — that move people from attention to conversion.",
   url: "https://sagacious.example.com",
   locale: "en_US",
 } as const;
 
 export const NAV_LINKS = [
-  { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
-  { label: "Experience", href: "/about#experience" },
-  { label: "Capabilities", href: "/#capabilities" },
+  { label: "Expertise", href: "/#capabilities" },
+  { label: "Work", href: "/work" },
+  { label: "Process", href: "/#process" },
+  { label: "Contact", href: "/contact" },
 ] as const;
 
 /** Contact channels — real links only when supplied. */

@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Hero from "@/components/home/Hero";
 import IntroSection from "@/components/home/IntroSection";
+import AboutPreview from "@/components/home/AboutPreview";
+import Capabilities from "@/components/home/Capabilities";
+import SystemsFlow from "@/components/home/SystemsFlow";
 import FollowTheLead from "@/components/home/FollowTheLead";
 import SelectedWork from "@/components/home/SelectedWork";
-import Capabilities from "@/components/home/Capabilities";
-import AboutPreview from "@/components/home/AboutPreview";
+import ProcessSection from "@/components/home/ProcessSection";
+import WorkflowShowcase from "@/components/home/WorkflowShowcase";
 import ExperienceTimeline from "@/components/home/ExperienceTimeline";
 import Testimonials from "@/components/home/Testimonials";
 import ContactCTA from "@/components/home/ContactCTA";
@@ -20,10 +23,13 @@ export default function HomePage() {
     <>
       <Hero />
       <IntroSection />
+      <AboutPreview />
+      <Capabilities />
+      <SystemsFlow />
       <FollowTheLead />
       <SelectedWork />
-      <Capabilities />
-      <AboutPreview />
+      <ProcessSection />
+      <WorkflowShowcase />
       <ExperienceTimeline />
       <Testimonials />
       <ContactCTA />

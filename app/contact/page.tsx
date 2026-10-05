@@ -7,7 +7,7 @@ import { CONTACT, SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Have a process that needs fixing? Tell Saga Cious what's breaking down and what you'd like to happen instead.",
+    "Work with Emmanuel Victor (Saga Shares) — websites, funnels, GoHighLevel CRM and automation systems that capture, nurture and convert leads.",
   alternates: { canonical: `${SITE.url}/contact` },
 };
 

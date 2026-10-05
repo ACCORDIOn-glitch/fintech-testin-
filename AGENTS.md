@@ -16,7 +16,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - **No:** framer-motion, UI kits, state libraries, fake backends. Contact form is frontend-only until an email provider is wired (see `.env.example`).
 - **Routes:** `/`, `/about`, `/work`, `/work/[slug]` (4 slugs in `data/projects.ts`), `/contact`. Dynamic pages must `await params` (Next 16 async Request APIs).
 - **Single source of truth:** `data/projects.ts`, `data/profile.ts`, `lib/site.ts`. Never duplicate project content across components.
-- **Design tokens:** `--background #060D14`, `--surface #0B1520`, `--foreground #F5F5F0`, `--muted #929292`, `--accent #22D3EE` (sparingly), `--border #1E2E3F`. Fonts: Sora (display), Inter (body) via `next/font`.
+- **Design tokens:** `--background #0B0B0B`, `--surface #181818`, `--foreground #F5F3EE`, `--muted #A7A29C`, `--accent #FF5A1F` (signal only, sparingly), `--accent-dim #C83E16`, `--border #2A2A2A`. Fonts: Sora (display), Inter (body) via `next/font`.
 - **Motion:** CSS for hovers/transitions; Motion only for scroll-linked, layout, gesture, spring, enter/exit. Honor `prefers-reduced-motion` (`MotionConfig reducedMotion="user"` + static fallbacks in LeadFlow/FollowTheLead/Reveal).
 - **Images:** SAG-branded SVG artwork in `public/images/` (`sag-*.svg` hero pieces, `project-*.svg` diagrams) + `saga-portrait.jpg`. If photographic finals arrive, save under `/public/images/`, update `data/projects.ts`, keep `next/image` usage.
 - **Honesty rules:** no invented metrics, testimonials stay labeled illustrative until real quotes exist, no invented social URLs (`lib/site.ts` CONTACT).

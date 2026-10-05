@@ -21,20 +21,21 @@ export default function Footer() {
 
         <div className="mt-14 grid gap-10 border-t border-line pt-10 md:grid-cols-[1fr_auto]">
           <div>
-            <p className="font-display text-xl font-bold tracking-[0.12em]">SAGA CIOUS</p>
-            <p className="label mt-2 text-faint">CRM · Automation · AI Workflows</p>
+            <p className="font-display text-xl font-bold tracking-[0.12em]">SAGA SHARES</p>
+            <p className="mt-1 text-sm text-muted">Emmanuel Victor — connected lead systems</p>
+            <p className="label mt-2 text-faint">GoHighLevel · Funnels · CRM · Automation</p>
           </div>
           <nav aria-label="Footer">
             <ul className="flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium text-muted">
               <li><Link className="transition-colors hover:text-accent" href="/work">Work</Link></li>
               <li><Link className="transition-colors hover:text-accent" href="/about">About</Link></li>
-              <li><Link className="transition-colors hover:text-accent" href="/about#experience">Experience</Link></li>
+              <li><Link className="transition-colors hover:text-accent" href="/#capabilities">Expertise</Link></li>
               <li><Link className="transition-colors hover:text-accent" href="/contact">Contact</Link></li>
             </ul>
           </nav>
         </div>
 
-        <p className="mt-10 text-xs text-faint">© 2026 Saga Cious</p>
+        <p className="mt-10 text-xs text-faint">© 2026 Saga Shares — Emmanuel Victor</p>
       </div>
     </footer>
   );

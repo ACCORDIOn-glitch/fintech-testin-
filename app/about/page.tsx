@@ -10,7 +10,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Saga Cious — CRM and marketing automation specialist turning messy processes into systems for capturing, qualifying and following up with leads.",
+    "Emmanuel Victor (Saga Shares) — building connected GoHighLevel, funnel, CRM and automation systems that capture, nurture and convert leads.",
   alternates: { canonical: `${SITE.url}/about` },
 };
 
@@ -36,7 +36,7 @@ export default function AboutPage() {
                 <div className="relative aspect-[4/5] w-full">
                   <Image
                     src="/images/saga-portrait.jpg"
-                    alt="Portrait of Saga Cious, CRM and Marketing Automation Specialist"
+                    alt="Portrait of Emmanuel Victor, Saga Shares — GoHighLevel, funnels, CRM and automation systems"
                     fill
                     sizes="(max-width: 1024px) 100vw, 450px"
                     loading="lazy"
@@ -48,7 +48,7 @@ export default function AboutPage() {
                   className="pointer-events-none absolute inset-x-0 top-0 h-0.5 origin-left scale-x-0 bg-accent transition-transform duration-500 group-hover:scale-x-100"
                 />
               </div>
-              <p className="label mt-3 text-faint">Saga Cious — CRM &amp; Automation Specialist</p>
+              <p className="label mt-3 text-faint">Emmanuel Victor — Saga Shares</p>
             </Reveal>
             <div className="space-y-5 leading-relaxed text-muted lg:col-span-8">
             <Reveal delay={0.1}>

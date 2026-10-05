@@ -97,7 +97,7 @@ export default function FollowTheLead() {
     <section ref={sectionRef} aria-labelledby="follow-heading" className="py-24 md:py-32">
       <Container>
         <Reveal>
-          <SectionLabel index="02">Follow the lead</SectionLabel>
+          <SectionLabel index="05">Follow the lead</SectionLabel>
         </Reveal>
         <Reveal delay={0.08}>
           <h2

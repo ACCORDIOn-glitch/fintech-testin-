@@ -13,39 +13,38 @@ export default function Hero() {
         <div className="grid gap-12 pb-16 md:pb-24 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-7">
             <Reveal>
-              <p className="label text-accent">CRM Systems · Automation · AI Workflows</p>
+              <p className="label text-accent">Emmanuel Victor — Saga Shares</p>
             </Reveal>
             <Reveal delay={0.08}>
               <h1
                 id="hero-heading"
                 className="font-display display-tight mt-6 text-[1.7rem] font-bold uppercase leading-[1.02] min-[400px]:text-[2.6rem] sm:text-6xl lg:text-7xl"
               >
-                I build systems that make lead follow-up happen{" "}
-                <span className="text-accent">automatically.</span>
+                I build the systems behind better customer journeys<span className="text-accent">.</span>
               </h1>
             </Reveal>
             <Reveal delay={0.16}>
               <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-                CRM automation, AI workflows and conversational experiences designed to help
-                businesses capture opportunities without relying on manual processes.
+                Websites, funnels, GoHighLevel CRM and automation — connected into one
+                system that captures, organizes, nurtures and converts leads.
               </p>
             </Reveal>
             <Reveal delay={0.24}>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <MagneticButton>
                   <Link
-                    href="/work"
+                    href="/contact"
                     className="inline-flex items-center justify-center gap-2 bg-accent px-7 py-3.5 font-mono-tech text-[0.8rem] font-bold uppercase tracking-[0.14em] text-void transition-colors hover:bg-ink"
                   >
-                    View selected work <ArrowRight size={16} aria-hidden="true" />
+                    Let&rsquo;s work together <ArrowRight size={16} aria-hidden="true" />
                   </Link>
                 </MagneticButton>
                 <MagneticButton>
                   <Link
-                    href="/contact"
+                    href="/work"
                     className="inline-flex items-center justify-center gap-2 border border-line px-7 py-3.5 font-mono-tech text-[0.8rem] font-bold uppercase tracking-[0.14em] text-ink transition-colors hover:border-accent hover:text-accent"
                   >
-                    Let&rsquo;s work together <ArrowUpRight size={16} aria-hidden="true" />
+                    View my work <ArrowUpRight size={16} aria-hidden="true" />
                   </Link>
                 </MagneticButton>
               </div>

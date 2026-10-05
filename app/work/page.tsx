@@ -5,7 +5,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Selected Work",
   description:
-    "Case studies in CRM automation, conversational systems, business insights and AI lead operations by Saga Cious.",
+    "Selected systems by Emmanuel Victor (Saga Shares) — GoHighLevel CRM, funnels, automation, conversational systems and AI lead operations.",
   alternates: { canonical: `${SITE.url}/work` },
 };
 

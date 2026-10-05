@@ -19,7 +19,7 @@ export default function Capabilities() {
     <section id="capabilities" aria-labelledby="cap-heading" className="scroll-mt-20 border-t border-line py-24 md:py-32">
       <Container>
         <Reveal>
-          <SectionLabel index="04">What I build</SectionLabel>
+          <SectionLabel index="03">What I build</SectionLabel>
         </Reveal>
         <Reveal delay={0.05}>
           <h2

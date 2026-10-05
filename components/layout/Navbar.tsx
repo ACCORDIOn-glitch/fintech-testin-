@@ -64,9 +64,9 @@ export default function Navbar() {
           <Link
             href="/"
             className="font-display text-lg font-bold tracking-[0.18em] text-ink"
-            aria-label="Saga Cious — home"
+            aria-label="Saga Shares — Emmanuel Victor, home"
           >
-            SAGA
+            SAGA<span className="text-accent">·</span>SHARES
           </Link>
 
           <ul className="hidden items-center gap-8 md:flex">
@@ -156,7 +156,7 @@ export default function Navbar() {
         >
           Let&rsquo;s talk <ArrowUpRight size={18} aria-hidden="true" />
         </Link>
-        <p className="label mt-auto pt-10 text-faint">CRM · Automation · AI Workflows</p>
+        <p className="label mt-auto pt-10 text-faint">GoHighLevel · Funnels · CRM · Automation</p>
       </div>
     </>
   );

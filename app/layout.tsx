@@ -31,13 +31,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default: SITE.title,
-    template: "%s | Saga Cious",
+    template: "%s | Saga Shares",
   },
   description: SITE.description,
   openGraph: {
     type: "website",
     locale: SITE.locale,
-    siteName: "Saga Cious",
+    siteName: "Saga Shares",
     title: SITE.title,
     description: SITE.description,
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#060D14",
+  themeColor: "#0B0B0B",
   colorScheme: "dark",
   viewportFit: "cover",
 };
@@ -76,19 +76,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
-              name: "Saga Cious — CRM & Marketing Automation Specialist",
+              name: "Emmanuel Victor — Saga Shares | GoHighLevel, Funnels, CRM & Automation",
               description: SITE.description,
               url: SITE.url,
               areaServed: "Worldwide",
               knowsAbout: [
                 "GoHighLevel",
-                "CRM automation",
-                "Marketing automation",
-                "ManyChat",
-                "n8n",
-                "AI workflows",
-                "Lead qualification",
-                "Sales pipelines",
+                "Sales funnels",
+                "Landing pages",
+                "Websites",
+                "CRM systems",
+                "Workflow automation",
+                "Lead capture",
+                "Lead nurturing",
+                "Follow-up systems",
+                "Conversion systems",
               ],
             }),
           }}

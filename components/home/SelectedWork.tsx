@@ -15,7 +15,7 @@ export default function SelectedWork() {
     <section aria-labelledby="work-heading" className="py-24 md:py-32">
       <Container>
         <Reveal>
-          <SectionLabel index="03">Selected work</SectionLabel>
+          <SectionLabel index="06">Selected work</SectionLabel>
         </Reveal>
         <div className="mt-5 flex flex-wrap items-end justify-between gap-6">
           <Reveal delay={0.05}>

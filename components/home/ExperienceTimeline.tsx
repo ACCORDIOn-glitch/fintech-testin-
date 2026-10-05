@@ -9,7 +9,7 @@ export default function ExperienceTimeline() {
     <section aria-labelledby="exp-heading" className="border-t border-line py-24 md:py-32">
       <Container>
         <Reveal>
-          <SectionLabel index="06">Experience</SectionLabel>
+          <SectionLabel index="09">Experience</SectionLabel>
         </Reveal>
         <div className="mt-5 flex flex-wrap items-end justify-between gap-6">
           <Reveal delay={0.05}>

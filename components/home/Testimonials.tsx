@@ -18,7 +18,7 @@ export default function Testimonials() {
     <section aria-labelledby="proof-heading" className="border-t border-line bg-surface py-24 md:py-32">
       <Container>
         <Reveal>
-          <SectionLabel index="07">Social proof</SectionLabel>
+          <SectionLabel index="10">Social proof</SectionLabel>
         </Reveal>
         <Reveal delay={0.05}>
           <h2 id="proof-heading" className="sr-only">

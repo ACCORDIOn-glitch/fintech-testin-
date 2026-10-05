@@ -4,14 +4,14 @@ export const dynamic = "force-static";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Saga Cious — CRM & Marketing Automation Specialist",
-    short_name: "Saga Cious",
+    name: "Emmanuel Victor — Saga Shares | GoHighLevel, Funnels, CRM & Automation",
+    short_name: "Saga Shares",
     description:
-      "CRM systems, GoHighLevel automations, AI workflows and conversational experiences that capture, qualify and follow up with leads.",
+      "Connected systems — websites, funnels, GoHighLevel CRM, automation, lead capture, nurturing and conversion — by Emmanuel Victor.",
     start_url: "/",
     display: "standalone",
-    background_color: "#060D14",
-    theme_color: "#060D14",
+    background_color: "#0B0B0B",
+    theme_color: "#0B0B0B",
     icons: [
       {
         src: "/icons/icon-512.png",
