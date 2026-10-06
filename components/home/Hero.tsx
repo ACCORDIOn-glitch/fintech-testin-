@@ -9,6 +9,8 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden pt-28 md:pt-36" aria-labelledby="hero-heading">
       <div className="blueprint absolute inset-0" aria-hidden="true" />
+      <div className="glass-orb glass-orb-orange -top-24 right-[-10%] h-96 w-96" aria-hidden="true" />
+      <div className="glass-orb glass-orb-white left-[-12%] top-1/3 h-80 w-80" aria-hidden="true" />
       <Container className="relative">
         <div className="grid gap-12 pb-16 md:pb-24 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-7">
@@ -50,7 +52,7 @@ export default function Hero() {
               </div>
             </Reveal>
             <Reveal delay={0.3}>
-              <p className="tnum dotgrid mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 border border-line px-4 py-2.5 font-mono-tech text-[0.68rem] uppercase tracking-[0.18em] text-faint">
+              <p className="tnum dotgrid glass mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 px-4 py-2.5 font-mono-tech text-[0.68rem] uppercase tracking-[0.18em] text-faint">
                 <span className="text-accent">● Nominal</span>
                 <span aria-hidden="true">/</span>
                 <span>Lead-flow v2.1</span>

@@ -6,8 +6,11 @@ import MagneticButton from "@/components/motion/MagneticButton";
 
 export default function ContactCTA() {
   return (
-    <section aria-labelledby="cta-heading" className="border-t border-line py-24 md:py-32">
-      <Container>
+    <section aria-labelledby="cta-heading" className="relative overflow-hidden border-t border-line py-24 md:py-32">
+      <div className="glass-orb glass-orb-orange left-1/4 top-[-30%] h-80 w-80" aria-hidden="true" />
+      <div className="glass-orb glass-orb-white right-[5%] top-[20%] h-64 w-64" aria-hidden="true" />
+      <Container className="relative">
+        <div className="glass glass-accent p-6 sm:p-10">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <Reveal>
@@ -41,6 +44,7 @@ export default function ContactCTA() {
               </MagneticButton>
             </Reveal>
           </div>
+        </div>
         </div>
       </Container>
     </section>

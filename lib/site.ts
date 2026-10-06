@@ -5,7 +5,7 @@ export const SITE = {
   title: "Emmanuel Victor — Saga Shares | GoHighLevel, Funnels, CRM & Automation",
   description:
     "Emmanuel Victor (Saga Shares) builds connected digital systems — websites, funnels, GoHighLevel CRM, workflow automation, lead capture, nurturing and conversion — that move people from attention to conversion.",
-  url: "https://sagacious.example.com",
+  url: "https://saga-cious.pages.dev",
   locale: "en_US",
 } as const;
 

@@ -71,7 +71,7 @@ export default function LeadFlow() {
 
   return (
     <div
-      className="frame-ticks border border-line bg-surface"
+      className="frame-ticks glass glass-accent"
       role="img"
       aria-label="Automation workflow visualization: new lead, captured, qualified, nurtured, booked"
     >

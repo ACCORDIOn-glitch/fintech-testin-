@@ -77,7 +77,7 @@ export default function WorkflowShowcase() {
               </h3>
             </Reveal>
             <Reveal delay={0.08} amount={0.2}>
-              <div className="frame-ticks group relative mt-6 overflow-hidden border border-line bg-void">
+              <div className="frame-ticks glass group relative mt-6 overflow-hidden">
                 <div className="relative aspect-[16/10] w-full">
                   <Image
                     src="/images/proof-ghl-nurturing.jpg"
@@ -144,7 +144,7 @@ export default function WorkflowShowcase() {
               </h3>
             </Reveal>
             <Reveal delay={0.08} amount={0.2}>
-              <div className="frame-ticks group relative mt-6 overflow-hidden border border-line bg-void">
+              <div className="frame-ticks glass group relative mt-6 overflow-hidden">
                 <div className="relative aspect-[16/10] w-full">
                   <Image
                     src="/images/proof-workflow-branching.jpg"
@@ -209,7 +209,7 @@ export default function WorkflowShowcase() {
             </Reveal>
             <div className="mt-6 grid items-start gap-8 lg:grid-cols-12">
               <Reveal delay={0.08} amount={0.2} className="lg:col-span-5">
-                <div className="frame-ticks group relative overflow-hidden border border-line bg-void">
+                <div className="frame-ticks glass group relative overflow-hidden">
                   <div className="relative aspect-square w-full">
                     <Image
                       src="/images/proof-content-system.jpg"

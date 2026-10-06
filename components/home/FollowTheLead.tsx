@@ -112,7 +112,7 @@ export default function FollowTheLead() {
           {/* Sticky lead record — transforms per stage */}
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-24">
-              <div className="frame-ticks border border-line bg-surface" aria-live="polite">
+              <div className="frame-ticks glass" aria-live="polite">
                 <div className="flex items-center justify-between border-b border-line px-5 py-3">
                   <p className="label text-faint">Lead record</p>
                   <p className="label text-accent">

@@ -21,7 +21,7 @@ export default function IntroSection() {
                 <span className="text-muted">They have a follow-up problem.</span>
               </h2>
             </Reveal>
-            <div className="mt-8 grid gap-6 text-base leading-relaxed text-muted md:grid-cols-2">
+            <div className="glass mt-8 grid gap-6 p-6 text-base leading-relaxed text-muted sm:p-8 md:grid-cols-2">
               <Reveal delay={0.1}>
                 <p>
                   Leads arrive from websites, social media, forms and campaigns. Without a

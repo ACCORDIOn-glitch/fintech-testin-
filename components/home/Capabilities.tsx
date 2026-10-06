@@ -30,7 +30,8 @@ export default function Capabilities() {
           </h2>
         </Reveal>
 
-        <ul className="mt-12 border-t border-line">
+        <div className="glass mt-12 px-4 py-2 sm:px-6">
+        <ul className="border-t border-line/0">
           {CAPABILITIES.map((c, i) => {
             const isOpen = open === i;
             return (
@@ -97,6 +98,7 @@ export default function Capabilities() {
             );
           })}
         </ul>
+        </div>
       </Container>
     </section>
   );

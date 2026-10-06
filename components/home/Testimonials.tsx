@@ -15,8 +15,9 @@ export default function Testimonials() {
   const t = TESTIMONIALS[index];
 
   return (
-    <section aria-labelledby="proof-heading" className="border-t border-line bg-surface py-24 md:py-32">
-      <Container>
+    <section aria-labelledby="proof-heading" className="relative overflow-hidden border-t border-line bg-surface py-24 md:py-32">
+      <div className="glass-orb glass-orb-orange right-[-8%] top-[-20%] h-72 w-72" aria-hidden="true" />
+      <Container className="relative">
         <Reveal>
           <SectionLabel index="10">Social proof</SectionLabel>
         </Reveal>
@@ -29,6 +30,7 @@ export default function Testimonials() {
         <div className="mt-8 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-9">
             <Reveal delay={0.08}>
+              <div className="glass p-6 sm:p-10">
               <blockquote key={index}>
                 <p className="font-display text-2xl font-medium leading-snug text-ink sm:text-4xl">
                   &ldquo;{t.quote}&rdquo;
@@ -44,6 +46,7 @@ export default function Testimonials() {
                   )}
                 </footer>
               </blockquote>
+              </div>
             </Reveal>
           </div>
           <div className="flex items-start gap-3 lg:col-span-3 lg:justify-end">

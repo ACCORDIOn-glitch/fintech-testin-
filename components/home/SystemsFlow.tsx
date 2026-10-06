@@ -68,7 +68,7 @@ export default function SystemsFlow() {
 
         <ol className="mt-12 grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
           {NODES.map((n, i) => (
-            <li key={n.stage} className="group relative bg-void p-6 sm:p-7">
+            <li key={n.stage} className="glass group relative p-6 sm:p-7">
               <Reveal delay={Math.min(i * 0.05, 0.2)}>
                 <p className="flex items-center gap-3">
                   <span

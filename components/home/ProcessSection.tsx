@@ -59,7 +59,8 @@ export default function ProcessSection() {
           </p>
         </Reveal>
 
-        <ol className="mt-12 border-t border-line">
+        <div className="glass mt-12 px-4 py-2 sm:px-6">
+        <ol className="border-t border-line/0">
           {STEPS.map((s, i) => (
             <li key={s.number}>
               <Reveal delay={Math.min(i * 0.05, 0.2)}>
@@ -79,6 +80,7 @@ export default function ProcessSection() {
             </li>
           ))}
         </ol>
+        </div>
       </Container>
     </section>
   );

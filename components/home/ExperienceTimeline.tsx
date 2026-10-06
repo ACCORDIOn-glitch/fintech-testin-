@@ -31,7 +31,8 @@ export default function ExperienceTimeline() {
           </Reveal>
         </div>
 
-        <ol className="mt-12">
+        <div className="glass mt-12 px-4 py-2 sm:px-6">
+        <ol>
           {EXPERIENCE.map((e, i) => (
             <li key={e.period}>
               <Reveal delay={Math.min(i * 0.05, 0.2)}>
@@ -46,6 +47,7 @@ export default function ExperienceTimeline() {
             </li>
           ))}
         </ol>
+        </div>
       </Container>
     </section>
   );

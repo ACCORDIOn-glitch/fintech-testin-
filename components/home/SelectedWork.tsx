@@ -88,7 +88,7 @@ export default function SelectedWork() {
                           </li>
                         ))}
                       </ul>
-                      <div className="mt-5 border-l-2 border-accent pl-4">
+                      <div className="glass glass-accent glass-callout mt-5 pl-4 pr-4 py-3">
                         <p className="text-sm font-semibold uppercase tracking-[0.14em] text-faint">
                           Outcome
                         </p>

@@ -35,29 +35,27 @@ export default function AboutPreview() {
           </div>
           <div className="lg:col-span-8">
             <Reveal delay={0.08}>
-              <h2
-                id="about-preview-heading"
-                className="font-display display-tight text-2xl font-bold uppercase sm:text-4xl"
-              >
-                I like turning messy processes into systems that make sense.
-              </h2>
-            </Reveal>
-            <Reveal delay={0.12}>
-              <p className="mt-6 max-w-2xl leading-relaxed text-muted">
-                My work sits at the intersection of CRM, marketing automation and business
-                development. I started from a broader virtual-assistance and business-support
-                background before moving deeper into automation and CRM systems — so I approach
-                technology from the operational problem first, not the tool.
-              </p>
-            </Reveal>
-            <Reveal delay={0.16}>
-              <Link
-                href="/about"
-                className="group mt-7 inline-flex items-center gap-2 text-sm font-semibold text-accent"
-              >
-                More about Saga
-                <ArrowRight size={16} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
-              </Link>
+              <div className="glass p-6 sm:p-8">
+                <h2
+                  id="about-preview-heading"
+                  className="font-display display-tight text-2xl font-bold uppercase sm:text-4xl"
+                >
+                  I like turning messy processes into systems that make sense.
+                </h2>
+                <p className="mt-6 max-w-2xl leading-relaxed text-muted">
+                  My work sits at the intersection of CRM, marketing automation and business
+                  development. I started from a broader virtual-assistance and business-support
+                  background before moving deeper into automation and CRM systems — so I approach
+                  technology from the operational problem first, not the tool.
+                </p>
+                <Link
+                  href="/about"
+                  className="group mt-7 inline-flex items-center gap-2 text-sm font-semibold text-accent"
+                >
+                  More about Saga
+                  <ArrowRight size={16} aria-hidden="true" className="transition-transform group-hover:translate-x-1" />
+                </Link>
+              </div>
             </Reveal>
           </div>
         </div>

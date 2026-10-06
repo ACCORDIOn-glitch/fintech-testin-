@@ -53,7 +53,7 @@ export default function Navbar() {
         className={cn(
           "fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300",
           scrolled || open
-            ? "border-line bg-void/85 backdrop-blur-md"
+            ? "glass border-line"
             : "border-transparent bg-transparent"
         )}
       >
