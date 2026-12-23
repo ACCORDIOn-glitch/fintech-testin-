@@ -6,16 +6,15 @@ export default function NotFound() {
   return (
     <section aria-labelledby="nf-heading" className="py-32 md:py-44">
       <Container>
-        <p className="label text-accent">Error 404</p>
+        <p className="label text-accent">Atlas · 404</p>
         <h1
           id="nf-heading"
           className="font-display display-tight mt-5 max-w-3xl text-4xl font-bold uppercase sm:text-6xl"
         >
-          Page not found.
+          This page isn&rsquo;t here.
         </h1>
         <p className="mt-6 max-w-md leading-relaxed text-muted">
-          The system couldn&rsquo;t find what you&rsquo;re looking for. It may have moved —
-          or the address was never captured.
+          This demo only has one workspace. Head back to your financial overview.
         </p>
         <Link
           href="/"

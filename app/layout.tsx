@@ -1,10 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Sora, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import MotionProvider from "@/components/motion/MotionProvider";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
-import { SITE } from "@/lib/site";
 
 const display = Sora({
   variable: "--font-display",
@@ -28,30 +24,30 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
   title: {
-    default: SITE.title,
-    template: "%s | Saga Shares",
+    default: "Atlas | Money, everywhere",
+    template: "%s | Atlas",
   },
-  description: SITE.description,
+  description:
+    "A simulated personal finance workspace. Demo data only; no real accounts, payments, trades, or credit decisions.",
   openGraph: {
     type: "website",
-    locale: SITE.locale,
-    siteName: "Saga Shares",
-    title: SITE.title,
-    description: SITE.description,
+    locale: "en_US",
+    siteName: "Atlas Demo",
+    title: "Atlas | Money, everywhere",
+    description: "A simulated personal finance workspace. No real money is handled.",
   },
   twitter: {
     card: "summary_large_image",
-    title: SITE.title,
-    description: SITE.description,
+    title: "Atlas | Money, everywhere",
+    description: "A simulated personal finance workspace. No real money is handled.",
   },
-  robots: { index: true, follow: true },
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0B0B0B",
-  colorScheme: "dark",
+  themeColor: "#F4F6F4",
+  colorScheme: "light",
   viewportFit: "cover",
 };
 
@@ -65,36 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <MotionProvider>
-          <Navbar />
-          <main id="main">{children}</main>
-          <Footer />
-        </MotionProvider>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "ProfessionalService",
-              name: "Emmanuel Victor — Saga Shares | GoHighLevel, Funnels, CRM & Automation",
-              description: SITE.description,
-              url: SITE.url,
-              areaServed: "Worldwide",
-              knowsAbout: [
-                "GoHighLevel",
-                "Sales funnels",
-                "Landing pages",
-                "Websites",
-                "CRM systems",
-                "Workflow automation",
-                "Lead capture",
-                "Lead nurturing",
-                "Follow-up systems",
-                "Conversion systems",
-              ],
-            }),
-          }}
-        />
+        <main id="main">{children}</main>
       </body>
     </html>
   );
